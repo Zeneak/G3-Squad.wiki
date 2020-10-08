@@ -8,7 +8,7 @@ BACS Education by Vu
 AAS Education by Jeremy
 ***
 
-Cert Education by Joey
+[Cert](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs) Education by Joey
 ***
 
 Bootcamp Education by Kate
