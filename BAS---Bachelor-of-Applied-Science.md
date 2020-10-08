@@ -1,1 +1,3 @@
-[wip]
+The Bachelor of Applied Science is a four year degree which is considered primarily a specialized professional degree. It's aimed at preparing and educating students to be active working participants in the field of study. In the information technology field that provides opportunities to work on functional coding, instruction on current professional trends, and other courses to balance out your education.
+
+The primary benefit of this degree is the instruction that focuses on practical application and feedback of skills necessary for your future profession. By the time you have completed this degree, you should be hireable and competent to work beside in a professional environment. 
