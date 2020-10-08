@@ -2,7 +2,7 @@
 BACS Education by Vu
 ***
 
-BAS Education by -Z-
+[BAS](https://github.com/Zeneak/G3-Squad/wiki/BAS---Bachelor-of-Applied-Science) Education by -Z-
 ***
 
 AAS Education by Jeremy
