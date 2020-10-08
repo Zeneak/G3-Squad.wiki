@@ -1,8 +1,8 @@
 
-Masters Education by Vu
+BACS Education by Vu
 ***
 
-BC/BS Education by -Z-
+BS Education by -Z-
 ***
 
 AAS Education by Jeremy
