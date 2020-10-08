@@ -2,7 +2,7 @@
 BACS Education by Vu
 ***
 
-BS Education by -Z-
+BAS Education by -Z-
 ***
 
 AAS Education by Jeremy
