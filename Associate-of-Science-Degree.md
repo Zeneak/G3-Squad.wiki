@@ -1,11 +1,9 @@
-An Associate of Applied Science (AAS) degree prepares graduates to enter a career immediately
+An Associate of Applied Science (AAS) degree is a two year degree which prepares graduates to enter a career immediately
 after graduation and have been considered terminal degrees [1](https://www.aarc.org/wp-content/uploads/2019/02/Degree_Definitions.pdf)
-Web Developers:  Web developers design and create websites.
-Associate's degree	$73,760
-(https://www.bls.gov/ooh/computer-and-information-technology/home.htm)
+
+The primary job in the tech field which an AAS degree prepares you is a job in Web Development. According to the US Bureau of Labor Statistics the average wage of a Web Developer with an AAS degree is: $73,760. [2](https://www.bls.gov/ooh/computer-and-information-technology/home.htm)
 
 
-https://www.bls.gov/ooh/computer-and-information-technology/home.htm
 
 The AAS degree at Seattle Central has a track to a BAS degree at North Seattle College.
 
