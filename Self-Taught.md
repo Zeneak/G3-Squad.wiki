@@ -28,7 +28,7 @@ Below is a list of resources that I have accumulated over the past few years whi
 
 ### Getting started
 * Some examples of MOOCs and open source university content:
-    * [Coursera](https://www.coursera.org/)
+    * [Coursera](https://www.coursera.org/) – In particular, I have found this class to be very helpful as a guidepost for how to ensure success in other classes: [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn). It's often found highly recommended in /learnprogramming. 
     * [LinkedIn Learning](https://www.linkedin.com/learning)
     * [edX](https://www.edx.org/)
     * [MIT](https://ocw.mit.edu/)
