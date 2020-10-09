@@ -21,6 +21,7 @@ Below is a list of resources that I have accumulated over the past few years whi
 
 ### Guides
 [OSSU](https://github.com/ossu/computer-science) – OSSU is one of the primary tools I’ve used. It’s both a guide to avoid huge knowledge gaps and a resource to locate open-source and free classes. 
+
 [TYCS](https://teachyourselfcs.com/) – The authors are a little bit old school and assume you already have some prior experience in the field and are looking to fill in what you don’t know. It has some great references for what you should study and why, as well as what books to look into. 
 
 ### Getting started
