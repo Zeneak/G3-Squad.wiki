@@ -27,7 +27,7 @@ Below is a list of resources that I have accumulated over the past few years whi
 [TYCS](https://teachyourselfcs.com/) – The authors are a little bit old school and the guide assumes you already have some prior experience in the field and are looking to fill in what you don’t know. It has some great references for what topics you should study and why, as well as what books to look into. 
 
 ### Getting started
-* Some examples of MOOCs and open source university content:
+* Some examples of MOOCs and online university content:
     * [Coursera](https://www.coursera.org/) – This class, [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn), ended up being very helpful as a guidepost for how to ensure success in other classes. It came highly recommended by some folks in /learnprogramming. 
     * [LinkedIn Learning](https://www.linkedin.com/learning)
     * [edX](https://www.edx.org/)
