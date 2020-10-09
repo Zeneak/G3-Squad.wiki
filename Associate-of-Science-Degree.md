@@ -1,5 +1,5 @@
 An Associate of Applied Science (AAS) degree is a two year degree which prepares graduates to enter a career immediately
-after graduation and has been considered a terminal degrees [1](https://www.aarc.org/wp-content/uploads/2019/02/Degree_Definitions.pdf)
+after graduation and has been considered a terminal degrees [[1]](https://www.aarc.org/wp-content/uploads/2019/02/Degree_Definitions.pdf)
 
 The primary job in the tech field which an AAS degree prepares you is Web Development. According to the US Bureau of Labor Statistics the average wage of a Web Developer with an AAS degree is: $73,760. [2](https://www.bls.gov/ooh/computer-and-information-technology/home.htm)
 Two thing to bear in mind with this
