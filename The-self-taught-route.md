@@ -1,4 +1,4 @@
-Somewhere along the way, just about anyone interested in learning computer science in 2020 has considered self-teaching. This might be just to see if you even like/are capable of programming, to find out what career options exist, or to dive into a topic you find intensely interesting. But once you commit to learning IT skills, you’re faced with the question: enroll in a program (like a [BAS](https://github.com/Zeneak/G3-Squad/wiki/BAS---Bachelor-of-Applied-Science), [BACS](), [AAS](https://github.com/Zeneak/G3-Squad/wiki/Associate-of-Science-Degree), [bootcamp](), or [certificate](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs)) or go it alone?
+Somewhere along the way, just about anyone interested in learning computer science in 2020 has considered self-teaching. This might be just to see if you even like/are capable of programming, to find out what career options exist, or to dive into a topic you find intensely interesting. But once you commit to learning IT skills, you’re faced with the question: enroll in a program (like a [BAS](https://github.com/Zeneak/G3-Squad/wiki/BAS---Bachelor-of-Applied-Science), [BACS], [AAS](https://github.com/Zeneak/G3-Squad/wiki/Associate-of-Science-Degree), [boot camp], or [certificate](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs)) or go it alone?
 
 ## Why self-educate?
 
@@ -22,7 +22,7 @@ Below is a list of resources that I have accumulated over the past few years whi
 ### Guides
 [OSSU](https://github.com/ossu/computer-science) – OSSU is one of the primary tools I’ve used. It’s both a guide to avoid huge knowledge gaps and a resource to locate open-source and free classes. 
 
-[TYCS](https://teachyourselfcs.com/) – The authors are a little bit old school and assume you already have some prior experience in the field and are looking to fill in what you don’t know. It has some great references for what you should study and why, as well as what books to look into. 
+[TYCS](https://teachyourselfcs.com/) – The authors are a little bit old school and the guide assumes you already have some prior experience in the field and are looking to fill in what you don’t know. It has some great references for what topics you should study and why, as well as what books to look into. 
 
 ### Getting started
 * Some examples of MOOCs and open source university content:
