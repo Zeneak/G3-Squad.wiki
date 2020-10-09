@@ -14,5 +14,5 @@ AAS Education by Jeremy
 Bootcamp Education by Kate
 ***
 
-Self-taught Education by Lewis 
+[Self-taught](https://github.com/Zeneak/G3-Squad/wiki/Self-Taught) Education by Lewis
 ***
