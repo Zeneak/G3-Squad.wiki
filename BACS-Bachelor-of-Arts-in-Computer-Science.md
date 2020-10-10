@@ -1,6 +1,6 @@
 ## Overview
 
-The Bachelor of Arts (BA) in Computer Science is a four year undergraduate degree program which offers a broader approach to education with an emphasis on the liberal arts. A BA degree focuses more on a liberal arts foundation whereas its counterpart, the Bachelor of Science (BS) degree, focuses more on the technical areas. At the end of the day it boils down to less science and math requirements but more electives in the liberal arts fields as a requirement for graduation. 
+The Bachelor of Arts (BA) in Computer Science is a four year undergraduate degree program which offers a broader approach to education with an emphasis on humanities. A BA degree focuses more on a liberal arts foundation whereas its counterpart, the Bachelor of Science (BS) degree, focuses more on the technical areas. At the end of the day it boils down to less science and math requirements but more electives as a requirement for graduation. 
 
 ## Advantages
 
