@@ -52,7 +52,7 @@ Below is a list of resources that I have accumulated over the past few years whi
 
 ### Dig in
 Sometimes the best way to learn is to do. Jump into an open source project or try your hand at coding a game!
-* [Up For Grabs](https://up-for-grabs.net/#/) — Awesome resource for finding open source projects that need help. 
+* [Up For Grabs](https://up-for-grabs.net/#/) – Awesome resource for finding open source projects that need help. 
 * [DragonRuby](https://dragonruby.itch.io/dragonruby-gtk) – The creators of DragonRuby are extremely excited about helping new people learn. They offer their toolkit for free to students and anyone with financial need. Join their Discord to meet some people and get help! 
 
 ## References
