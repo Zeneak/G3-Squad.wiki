@@ -1,3 +1,5 @@
+# Associates of Applied Science
+
 An Associate of Applied Science (AAS) degree is a two year degree which prepares graduates to enter a career immediately
 after graduation [[0]](https://github.com/Zeneak/G3-Squad/wiki/Associate-of-Science-Degree) and has been considered a terminal degree [[1]](https://www.aarc.org/wp-content/uploads/2019/02/Degree_Definitions.pdf)
 
