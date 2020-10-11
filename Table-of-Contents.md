@@ -11,7 +11,7 @@ AAS Education by Jeremy
 [Cert](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs) Education by Joey
 ***
 
-Bootcamp Education by Kate
+[Bootcamp](https://github.com/Zeneak/G3-Squad/wiki/Coding-Bootcamps) Education by Kate
 ***
 
 [Self-taught](https://github.com/Zeneak/G3-Squad/wiki/Self-Taught) Education by Lewis
