@@ -22,5 +22,5 @@ Lastly while an AAS degree is normally considered a terminal degree, Seattle Cen
 ## References 
  1. https://it.seattlecentral.edu/
  2. https://www.savingforcollege.com/article/average-student-loan-debt-at-graduation
- 3.
- 4.
+ 3. https://www.bls.gov/ooh/computer-and-information-technology/home.htm
+ 4. https://fred.stlouisfed.org/series/MEPAINUSA672N
