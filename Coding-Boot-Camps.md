@@ -9,7 +9,7 @@ Although the cost for a boot camp overall is quite less than a university, you u
 Although the boot camps are short, the time commitment required can be 60–80 hours per week. This is not an option for people who already have a full time job. 
 There are no guarantees that you will get hired after completing a boot camp. Many companies still require a degree to get your foot in the door. With boot camps turning out grads in such a short period of time, it's flooding the job market with recent grads, and competition is high. 
 
-## Seattle Boot camps
+## Seattle Boot Camps
 If you think a coding boot camp is right for you, here are a few options in the Seattle area (in no particular order):
 * [Ada Developers Academy](https://adadevelopersacademy.org/) — A women-only boot camp!
 * [Flatiron](https://flatironschool.com/campuses/seattle)
