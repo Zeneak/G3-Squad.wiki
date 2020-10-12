@@ -1,4 +1,4 @@
-# The self-taught route
+## Overview
 
 Somewhere along the way, just about anyone interested in learning computer science in 2020 has considered self-teaching. This might be just to see if you even like/are capable of programming, to find out what career options exist, or to dive into a topic you find intensely interesting. But once you commit to learning IT skills, you’re faced with the question: enroll in a program (like a [BAS](https://github.com/Zeneak/G3-Squad/wiki/BAS---Bachelor-of-Applied-Science), [BACS], [AAS](https://github.com/Zeneak/G3-Squad/wiki/Associate-of-Science-Degree), [boot camp], or [certificate](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs)) or go it alone?
 
