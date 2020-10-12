@@ -15,7 +15,7 @@ after graduation. There are five major IT AAS degrees at Seattle Central: Web De
 1) The median personal income in Seattle is ~$93,481, [[5]](https://www.seattlepi.com/seattlenews/article/Median-income-in-Seattle-reaches-93K-in-2018-up-14472129.php) the median person income of a person with an AAS degree: $54,965 [[6]](https://www.payscale.com/research/US/Degree=Associate_of_Applied_Science_(AAS)/Salary) Although the median salary is much higher than the nationwide average its still much lower than the the Seattle median. 
 3) Although an AAS will teach you skills which are very much in demand and potentially saleable worldwide, there is a hard cap to your earnings if you do not continue on and complete a 4+ year degree. Many recruiters in larger companies will ignore resumes with less than a 4 year degree.
 
-4) Finally: Automation is and continues to be a real thing in the tech sector, and Web development is an easy candidate for automation. [[citation needed]](...)
+4) Finally: Automation is and continues to be a real thing in the tech sector, and Web development is an easy candidate for automation. [[7]](...)
 
 
 ## References 
