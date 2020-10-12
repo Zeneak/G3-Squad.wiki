@@ -20,4 +20,4 @@ If you think a coding boot camp is right for you, here are a few options in the 
 * [Galvanize](https://www.galvanize.com/)
 * [Code Fellows](https://www.codefellows.org/)
 * [Tech Academy](https://www.learncodinganywhere.com/)
-* [Skillspire](https://www.skillspire.net/https://www.skillspire.net/)
+* [Skillspire](https://www.skillspire.net/)
