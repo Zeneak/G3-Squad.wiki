@@ -13,7 +13,7 @@ The number one disadvantage to a BA degree is the upfront cost it takes to atten
 
 ## References
 
-    1. https://seidenbergnews.blogs.pace.edu/2019/10/28/ba-versus-bs-in-computer-science-which-should-you-choose
-    2. https://www.mydegreeguide.com/computer-science-ba-vs-bs
-    3. https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm#tab-1
+1. https://seidenbergnews.blogs.pace.edu/2019/10/28/ba-versus-bs-in-computer-science-which-should-you-choose
+2. https://www.mydegreeguide.com/computer-science-ba-vs-bs
+3. https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm#tab-1
        
