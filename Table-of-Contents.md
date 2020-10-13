@@ -11,7 +11,7 @@
 [Cert](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs) Education by Joey
 ***
 
-[Bootcamp](https://github.com/Zeneak/G3-Squad/wiki/Coding-Boot-Camps) Education by Kate
+[Boot Camp](https://github.com/Zeneak/G3-Squad/wiki/Coding-Boot-Camps) Education by Kate
 ***
 
 [Self-taught](https://github.com/Zeneak/G3-Squad/wiki/Self-Taught) Education by Lewis
