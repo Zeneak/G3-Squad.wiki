@@ -5,13 +5,13 @@
 [BAS](https://github.com/Zeneak/G3-Squad/wiki/BAS---Bachelor-of-Applied-Science) Education by -Z-
 ***
 
-AAS Education by Jeremy
+[AAS](https://github.com/Zeneak/G3-Squad/wiki/Associate-of-Science-Degree) Education by Jeremy
 ***
 
 [Cert](https://github.com/Zeneak/G3-Squad/wiki/Certificate-Programs) Education by Joey
 ***
 
-[Bootcamp](https://github.com/Zeneak/G3-Squad/wiki/Coding-Bootcamps) Education by Kate
+[Bootcamp](https://github.com/Zeneak/G3-Squad/wiki/Coding-Boot-Camps) Education by Kate
 ***
 
 [Self-taught](https://github.com/Zeneak/G3-Squad/wiki/Self-Taught) Education by Lewis
